@@ -1,0 +1,7 @@
+{
+  "package_name": "entri_ros2_pubsub_cpp",
+  "output_dir": "/home/jahesh/ros2_ws/src/entri_ros2_pubsub_cpp/build/entri_ros2_pubsub_cpp/rosidl_generator_type_description/entri_ros2_pubsub_cpp",
+  "idl_tuples": [
+    "/home/jahesh/ros2_ws/src/entri_ros2_pubsub_cpp/build/entri_ros2_pubsub_cpp/rosidl_adapter/entri_ros2_pubsub_cpp:msg/RobotStatus.idl"
+  ]
+}

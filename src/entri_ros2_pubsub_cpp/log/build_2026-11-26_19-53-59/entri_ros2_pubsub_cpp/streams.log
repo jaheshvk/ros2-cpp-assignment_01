@@ -1,0 +1,57 @@
+[0.012s] Invoking command in '/home/jahesh/ros2_ws/src/entri_ros2_pubsub_cpp/build/entri_ros2_pubsub_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/jahesh/ros2_ws/src/entri_ros2_pubsub_cpp -DCMAKE_INSTALL_PREFIX=/home/jahesh/ros2_ws/src/entri_ros2_pubsub_cpp/install/entri_ros2_pubsub_cpp
+[0.112s] -- The C compiler identification is GNU 13.3.0
+[0.218s] -- The CXX compiler identification is GNU 13.3.0
+[0.247s] -- Detecting C compiler ABI info
+[0.395s] -- Detecting C compiler ABI info - done
+[0.416s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.416s] -- Detecting C compile features
+[0.417s] -- Detecting C compile features - done
+[0.434s] -- Detecting CXX compiler ABI info
+[0.620s] -- Detecting CXX compiler ABI info - done
+[0.641s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.642s] -- Detecting CXX compile features
+[0.643s] -- Detecting CXX compile features - done
+[0.650s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.925s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.094s] -- Found rclcpp: 28.1.23 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.159s] -- Found rosidl_generator_c: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.175s] -- Found rosidl_generator_cpp: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.195s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.217s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.333s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.335s] -- Found rmw_fastrtps_cpp: 8.4.5 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.452s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.496s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.537s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.682s] -- Found std_msgs: 5.3.8 (/opt/ros/jazzy/share/std_msgs/cmake)
+[1.698s] -- Found rosidl_default_generators: 1.6.1 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[1.711s] -- Found rosidl_adapter: 4.6.10 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[2.814s] -- Found ament_cmake_ros: 0.12.2 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[4.081s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.465s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.470s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[4.641s] -- Found PythonExtra: /usr/bin/python3  
+[5.330s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[5.443s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[5.446s] [0mCMake Deprecation Warning at /opt/ros/jazzy/share/rosidl_cmake/cmake/rosidl_target_interfaces.cmake:32 (message):
+[5.447s]   Use rosidl_get_typesupport_target() and target_link_libraries() instead of
+[5.447s]   rosidl_target_interfaces().  i.e:
+[5.447s] 
+[5.447s]     rosidl_get_typesupport_target(cpp_typesupport_target "${PROJECT_NAME}" "rosidl_typesupport_cpp")
+[5.447s]     target_link_libraries(${PROJECT_NAME}_node "${cpp_typesupport_target}")
+[5.447s] 
+[5.447s] Call Stack (most recent call first):
+[5.447s]   CMakeLists.txt:24 (rosidl_target_interfaces)
+[5.448s] 
+[5.448s] [0m
+[5.448s] [31mCMake Error at /opt/ros/jazzy/share/rosidl_cmake/cmake/rosidl_target_interfaces.cmake:50 (message):
+[5.448s]   rosidl_target_interfaces() the second argument 'entri_ros2_pubsub_cpp'
+[5.448s]   concatenated with the third argument
+[5.448s]   'entri_ros2_pubsub_cpp__rosidl_typesupport_cpp' using double underscores
+[5.448s]   must be a valid target name
+[5.448s] Call Stack (most recent call first):
+[5.448s]   CMakeLists.txt:24 (rosidl_target_interfaces)
+[5.449s] 
+[5.449s] [0m
+[5.449s] -- Configuring incomplete, errors occurred!
+[5.467s] Invoked command in '/home/jahesh/ros2_ws/src/entri_ros2_pubsub_cpp/build/entri_ros2_pubsub_cpp' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/jahesh/ros2_ws/src/entri_ros2_pubsub_cpp -DCMAKE_INSTALL_PREFIX=/home/jahesh/ros2_ws/src/entri_ros2_pubsub_cpp/install/entri_ros2_pubsub_cpp

@@ -1,0 +1,6 @@
+{
+  "package_name": "entri_ros2_pubsub_cpp",
+  "non_idl_tuples": [
+    "/home/jahesh/ros2_ws/src/entri_ros2_pubsub_cpp:msg/RobotStatus.msg"
+  ]
+}
